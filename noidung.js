@@ -12,27 +12,31 @@ window.NOI_DUNG = {
 
   /* ---------- 1. THÔNG TIN CHUNG ---------- */
   ten: "Đoàn Văn Tâm",
-  chuVietTat: "VT",
   anhChanDung: "anh/chan-dung.png",
   fileCV: "",                       // Ví dụ: "cv/DoanVanTam-CV.pdf". Để trống thì ẩn nút Tải CV
   capNhat: "12/2026",
 
   /* ---------- 2. PHẦN MỞ ĐẦU ---------- */
   moDau: {
-    nhan: "PERFORMANCE MARKETING · TIKTOK SHOP",
-    tieuDe: "Đọc phễu đến tận đơn hàng,",
-    tieuDeNhan: "scale khi số liệu cho phép.",
-    gioiThieu: "Mình lên kế hoạch, chạy và tối ưu quảng cáo Facebook, TikTok, GMV Max, vận hành TikTok Shop và tự làm video quảng cáo, giữ chi phí trong ngưỡng có lãi.",
-    chucDanh: "Digital Marketing Specialist",
-    tuNgay: "Từ 03/2026",
-    nhanSoLon: "Doanh thu Facebook Ads mình scale mỗi tháng",
-    soLon: "5 tỷ",
-    donVi: "VND",
-    ghiChuSoLon: "Chi phí quảng cáo giữ dưới 18% doanh thu",
-    baBuoc: ["Test creative", "Đọc phễu tới đơn", "Scale có kiểm soát"],
-    oNho: [
-      { nhan: "Nền tảng", so: "4", chiTiet: "Facebook · TikTok · GMV Max · TikTok Shop" },
-      { nhan: "Ngành hàng đã chạy", so: "4", chiTiet: "Bán lẻ · Thời trang · FMCG · Gia dụng" }
+    logo: "Tâm",
+    loiChao: "Hello, I'm Tâm!",
+    tenHaiDong: ["Đoàn", "Văn Tâm"],
+    chucDanh: "Digital Marketing Specialist · Paid Media & TikTok Shop",
+    gioiThieu: "Mình chạy quảng cáo Facebook, TikTok, GMV Max và tự dựng luôn video cho camp. Tại NEVI, mình đưa một TikTok Shop từ 0 lên 300 đơn/ngày. Hiện tại mình scale Facebook Ads 5 tỷ doanh thu mỗi tháng, chi phí giữ dưới 18%.",
+    bangChu: "Đọc phễu tới đơn · Scale bằng số liệu",
+
+    /* Các thẻ bay quanh ảnh chân dung.
+       - icon: ads, bag, live, play, tag, shop, chart
+       - mau: vang, cam, xanh, ngoc, trang
+       - Muốn thẻ là ảnh thật (bìa video, bài đăng): thêm anh: "anh/ten-anh.jpg"   */
+    the: [
+      { so: "5 tỷ", moTa: "doanh thu/tháng Facebook Ads", icon: "ads", mau: "vang" },
+      { so: "300", moTa: "đơn/ngày TikTok Shop", icon: "bag", mau: "ngoc" },
+      { so: "500tr+", moTa: "GMV livestream Coca-Cola", icon: "live", mau: "cam" },
+      { so: "100K+", moTa: "lượt xem video TikTok", icon: "play", mau: "trang" },
+      { so: "15", moTa: "gian hàng đang vận hành", icon: "shop", mau: "xanh" },
+      { so: "1,9tr", moTa: "giá trị đơn trung bình", icon: "tag", mau: "vang" },
+      { so: "40tr", moTa: "doanh thu dự án tốt nghiệp", icon: "chart", mau: "ngoc" }
     ]
   },
 
@@ -46,6 +50,19 @@ window.NOI_DUNG = {
 
   /* ---------- 4. GIỚI THIỆU ---------- */
   gioiThieu: {
+    the: {
+      chucDanh: "Digital Marketing Specialist",
+      tuNgay: "Từ 03/2026",
+      nhanSoLon: "Doanh thu Facebook Ads mình scale mỗi tháng",
+      soLon: "5 tỷ",
+      donVi: "VND",
+      ghiChu: "Chi phí quảng cáo giữ dưới 18% doanh thu",
+      baBuoc: ["Test creative", "Đọc phễu tới đơn", "Scale có kiểm soát"],
+      oNho: [
+        { nhan: "Nền tảng", so: "4", chiTiet: "Facebook · TikTok · GMV Max · TikTok Shop" },
+        { nhan: "Ngành hàng đã chạy", so: "4", chiTiet: "Bán lẻ · Thời trang · FMCG · Gia dụng" }
+      ]
+    },
     tieuDe: "Creative kéo khách tới,",
     tieuDeNhan: "con số quyết định có tăng tiền hay không.",
     doanVan: "Mình bắt đầu từ viết kịch bản và dựng video ngắn, rồi chuyển sang chạy quảng cáo và vận hành sàn. Vì tự làm được cả creative lẫn đọc số, mình test nhanh, biết video nào ra đơn, lúc nào nên tắt và lúc nào nên tăng ngân sách.",
